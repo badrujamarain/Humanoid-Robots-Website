@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RoboVerse | About Robotics</title>
+    <meta
+      name="description"
+      content="Learn what robotics is, why this website was created, and where robotics is used in the modern world."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Header and navigation for the main website pages. -->
+    <header class="site-header">
+      <div class="header-shell">
+        <a class="brand" href="index.html" aria-label="RoboVerse home page">
+          <img class="brand-logo" src="roboverse-logo.png" alt="RoboVerse" />
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="robot-types.html">Types</a>
+          <a href="applications.html">Applications</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-shell">
+      <!-- Page banner introduces the About Robotics page. -->
+      <header class="page-banner reveal">
+        <h1 id="about-title">About Robotics</h1>
+      </header>
+
+      <!-- Robotics image section provides a visual banner for the page. -->
+      <section class="section reveal" aria-labelledby="about-title">
+        <article class="page-banner-panel">
+          <img
+            class="page-banner-image"
+            src="About.jpg"
+            alt="Futuristic robot visual used as a robotics banner image."
+            loading="lazy"
+            decoding="async"
+          />
+        </article>
+      </section>
+
+      <!-- Short introduction section explains robotics briefly. -->
+      <section class="section" aria-labelledby="about-introduction-title">
+        <article class="panel reveal">
+          <h2 id="about-introduction-title">Short Introduction</h2>
+          <p>
+            Robotics is a cross-functional area relating to the design, construction, programming, and control of machines that can perform tasks with a degree of autonomy. It builds on a variety of fields of knowledge, such as mechanical engineering, electrical engineering, computer science, and artificial intelligence, to create systems capable of perceiving, information processing, and responsiveness to their surroundings.
+          </p>
+        </article>
+      </section>
+
+      <!-- Mission and purpose section explains why the website was created. -->
+      <section class="section" aria-labelledby="about-mission-title">
+        <article class="panel reveal">
+          <h2 id="about-mission-title">Mission / Purpose</h2>
+          <p>
+            This website was created to explain robotics in a simple and clear
+            way. Its purpose is to help students and visitors understand what
+            robotics is, why it matters, and how it is used in the world today.
+            The site will foster the knowledge of the role of robotics in innovation, efficiency, and problem solving in various fields.
+          </p>
+        </article>
+      </section>
+
+      <!-- Key information cards summarise important robotics ideas. -->
+      <section class="section" aria-labelledby="about-key-information-title">
+        <header class="section-heading reveal">
+          <h2 id="about-key-information-title">Key Information</h2>
+        </header>
+        <div class="card-grid">
+          <article class="panel reveal">
+            <h3>What is robotics</h3>
+            <p>
+              Robotics is a field that focuses on building and controlling
+              machines that can perform tasks automatically or with human support.
+            </p>
+          </article>
+          <article class="panel reveal delay-1">
+            <h3>Why robotics is important</h3>
+            <p>
+              Robotics is important because it improves speed, accuracy, safety,
+              and efficiency in jobs that are difficult or repetitive.
+            </p>
+          </article>
+          <article class="panel reveal delay-2">
+            <h3>Where robotics is used</h3>
+            <p>
+              Robotics is used in a great number of fields, which proves its universal 
+              applicability and versatility. Robotics is also critical in scientific research.
+            </p>
+          </article>
+          <article class="panel reveal">
+            <h3>Future trends</h3>
+            <p>
+              Future robotics will include smarter systems, more automation,
+              and stronger use of artificial intelligence in everyday life.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer contains useful links repeated across the website. -->
+    <footer class="site-footer">
+      <div class="footer-columns">
+        <nav class="footer-column footer-navigation" aria-label="Footer main links">
+          <h3>Main</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-column" aria-label="Footer social links">
+          <h3>Social</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit GitHub (opens in a new tab)">GitHub</a></li>
+            <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit Twitter X (opens in a new tab)">Twitter (X)</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit YouTube (opens in a new tab)">YouTube</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit Facebook (opens in a new tab)">Facebook</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="footer-note">
+        RoboVerse © <span data-current-year></span>.
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RoboVerse | Home</title>
+    <meta
+      name="description"
+      content="Explore robotics, its real-world applications, and the future of intelligent machines."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Header and navigation for moving between website pages. -->
+    <header class="site-header">
+      <div class="header-shell">
+        <a class="brand" href="index.html" aria-label="RoboVerse home page">
+          <img class="brand-logo" src="roboverse-logo.png" alt="RoboVerse" />
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="about.html">About</a>
+          <a href="robot-types.html">Types</a>
+          <a href="applications.html">Applications</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero section introduces the theme and purpose of the website. -->
+      <section class="hero section" aria-labelledby="home-title">
+        <div class="hero-copy reveal">
+          <h1 id="home-title">Discover the World of Robotics</h1>
+          <p class="lead">
+            Learn how robotics is changing modern society through clear explanations,
+            engaging visuals, and easy-to-follow sections.
+          </p>
+          <div class="button-row">
+            <a class="button primary" href="robot-types.html">Explore Robotics</a>
+            <a class="button ghost" href="#what-is-robotics">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Main hero image supports the robotics theme visually. -->
+        <div class="hero-art reveal delay-1">
+          <figure class="hero-image-frame">
+            <img
+              src="HEROIMG.jpg"
+              alt="Futuristic humanoid robot portrait with glowing interface lights."
+              loading="eager"
+              decoding="async"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- What is robotics section gives a simple definition for visitors. -->
+      <section class="section ruled-section" aria-labelledby="what-is-robotics-title">
+        <article class="panel intro-panel reveal" id="what-is-robotics">
+          <h2 id="what-is-robotics-title">What is robotics?</h2>
+          <p>
+            Robotics is the study and development of machines that can sense,
+            process information, and perform tasks automatically or with human
+            guidance. It combines engineering, electronics, and computer science to create robots that can support people in homes, hospitals, factories, space exploration, and many other areas.
+          </p>
+        </article>
+      </section>
+
+      <!-- Why Robotics Matters cards explain key benefits of robotics. -->
+      <section class="section section-stack" aria-labelledby="why-robotics-matters-title">
+        <header class="section-heading reveal" id="why-robotics-matters">
+          <h2 id="why-robotics-matters-title">Why Robotics Matters</h2>
+        </header>
+        <div class="quick-grid wide reveal delay-1">
+          <article class="quick-card">
+            <h3>Precision</h3>
+            <p>Robots can repeat tasks with a high level of accuracy.</p>
+          </article>
+          <article class="quick-card">
+            <h3>Safety</h3>
+            <p>They reduce human exposure to hazardous environments.</p>
+          </article>
+          <article class="quick-card">
+            <h3>Efficiency</h3>
+            <p>Automation saves time and improves productivity.</p>
+          </article>
+          <article class="quick-card">
+            <h3>Innovation</h3>
+            <p>Robotics opens new possibilities in science and technology.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Future trends section highlights possible developments in robotics. -->
+      <section class="section section-stack" aria-labelledby="future-trends-title">
+        <header class="section-heading reveal" id="future-trends">
+          <h2 id="future-trends-title">Future Trends</h2>
+        </header>
+        <div class="quick-grid reveal delay-1">
+          <article class="quick-card">
+            <h3>AI robots</h3>
+            <p>More robots will use artificial intelligence to learn from data.</p>
+          </article>
+          <article class="quick-card">
+            <h3>Smart systems</h3>
+            <p>Connected robots will work together with sensors and cloud tools.</p>
+          </article>
+          <article class="quick-card">
+            <h3>Automation</h3>
+            <p>Automation will continue expanding across industry and public life.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer contains secondary navigation and social media links. -->
+    <footer class="site-footer">
+      <div class="footer-columns">
+        <nav class="footer-column footer-navigation" aria-label="Footer main links">
+          <h3>Main</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-column" aria-label="Footer social links">
+          <h3>Social</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit GitHub (opens in a new tab)">GitHub</a></li>
+            <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit Twitter X (opens in a new tab)">Twitter (X)</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit YouTube (opens in a new tab)">YouTube</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit Facebook (opens in a new tab)">Facebook</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="footer-note">
+        RoboVerse © <span data-current-year></span>. 
+      </p>
+    </footer>
+  </body>
+</html>

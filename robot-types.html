@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RoboVerse | Types of Robots</title>
+    <meta
+      name="description"
+      content="Explore six different types of robots and learn how each one is designed for a different purpose."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Header and navigation for the main website pages. -->
+    <header class="site-header">
+      <div class="header-shell">
+        <a class="brand" href="index.html" aria-label="RoboVerse home page">
+          <img class="brand-logo" src="roboverse-logo.png" alt="RoboVerse" />
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="robot-types.html" aria-current="page">Types</a>
+          <a href="applications.html">Applications</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-shell">
+      <!-- Hero title and image section introduces the robot types page. -->
+      <section class="section reveal types-showcase" aria-labelledby="robot-types-title">
+        <div class="types-showcase-copy">
+          <h1 id="robot-types-title">Types of Robots</h1>
+        </div>
+
+        <figure class="types-showcase-art">
+          <img
+            src="Types 001.png"
+            alt="Illustration of different robot types including an industrial arm, humanoid robot, and service robot."
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </section>
+
+      <!-- Short introduction section explains why robots are grouped by type. -->
+      <section class="section" aria-labelledby="robot-types-introduction-title">
+        <article class="panel reveal">
+          <h2 id="robot-types-introduction-title">Short Introduction</h2>
+          <p>
+            The robots are built in various shapes depending on the activities they are supposed to carry out and where they are supposed to work. The needs of industries, hospitals, homes, defence systems, and space missions are not similar and this is why robotic systems are constructed with a particular structure, capabilities, and functions. It is a general area that consists of specialised machines designed to address various practical issues.
+          </p>
+        </article>
+      </section>
+
+      <!-- Comparison table section compares robot types by use and benefit. -->
+      <section class="section" aria-labelledby="robot-comparison-title">
+        <article class="panel reveal table-panel">
+          <h2 id="robot-comparison-title">Comparison of Robot Types</h2>
+          <p>
+            The table below shows different robot categories, their main uses,
+            examples, and key benefits.
+          </p>
+
+          <div class="table-scroll">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th scope="col">Robot Type</th>
+                  <th scope="col">Main Use</th>
+                  <th scope="col">Example</th>
+                  <th scope="col">Benefit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Industrial</td>
+                  <td>Manufacturing</td>
+                  <td>Robot Arm</td>
+                  <td>Precision</td>
+                </tr>
+                <tr>
+                  <td>Medical</td>
+                  <td>Healthcare</td>
+                  <td>Surgery</td>
+                  <td>Safety</td>
+                </tr>
+                <tr>
+                  <td>Service</td>
+                  <td>Assistance</td>
+                  <td>Hotel Bot</td>
+                  <td>Convenience</td>
+                </tr>
+                <tr>
+                  <td>Military</td>
+                  <td>Defence</td>
+                  <td>Bomb disposal robot</td>
+                  <td>Risk reduction</td>
+                </tr>
+                <tr>
+                  <td>Space</td>
+                  <td>Exploration</td>
+                  <td>Rover</td>
+                  <td>Durability</td>
+                </tr>
+                <tr>
+                  <td>Humanoid</td>
+                  <td>Interaction</td>
+                  <td>Human-like robot</td>
+                  <td>Assistance</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <!-- Robot type cards give quick summaries of each category. -->
+      <section class="section" aria-labelledby="robot-types-title">
+        <div class="quick-grid">
+          <article class="panel reveal type-panel">
+            <h2>Industrial Robots</h2>
+            <p>Used in factories for assembly, welding, packaging, and precision work.</p>
+          </article>
+
+          <article class="panel reveal delay-1 type-panel">
+            <h2>Medical Robots</h2>
+            <p>Support surgery, patient care, rehabilitation, and hospital delivery tasks.</p>
+          </article>
+
+          <article class="panel reveal delay-2 type-panel">
+            <h2>Service Robots</h2>
+            <p>Assist people in homes, shops, hotels, and other public places.</p>
+          </article>
+
+          <article class="panel reveal type-panel">
+            <h2>Military Robots</h2>
+            <p>Used for surveillance, bomb disposal, defence support, and risky missions.</p>
+          </article>
+
+          <article class="panel reveal delay-1 type-panel">
+            <h2>Space Robots</h2>
+            <p>Explore planets, collect data, and perform tasks where humans cannot easily go.</p>
+          </article>
+
+          <article class="panel reveal delay-2 type-panel">
+            <h2>Humanoid Robots</h2>
+            <p>Designed to look or move like humans for research, assistance, and interaction.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer contains repeated navigation and social links. -->
+    <footer class="site-footer">
+      <div class="footer-columns">
+        <nav class="footer-column footer-navigation" aria-label="Footer main links">
+          <h3>Main</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-column" aria-label="Footer social links">
+          <h3>Social</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit GitHub (opens in a new tab)">GitHub</a></li>
+            <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit Twitter X (opens in a new tab)">Twitter (X)</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit YouTube (opens in a new tab)">YouTube</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer external" aria-label="Visit Facebook (opens in a new tab)">Facebook</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="footer-note">
+        RoboVerse © <span data-current-year></span>.
+      </p>
+    </footer>
+  </body>
+</html>
